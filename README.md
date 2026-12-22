@@ -43,3 +43,7 @@ El texto leído se envía a Google. Los audios quedan en `~/.cache/lector` y se 
 
 `probar_voces.py` y `presentaciones.py` comparan voces de Google y OpenAI. Necesitan `uv` y
 una clave de OpenAI en `~/.config/lector/openai.key`.
+
+## Licencia
+
+[MIT](LICENSE)
