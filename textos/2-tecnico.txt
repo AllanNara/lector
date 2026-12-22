@@ -1,0 +1,3 @@
+La versión 2.4 del servicio redujo el tiempo de respuesta de 380 a 95 milisegundos. El cambio principal fue agregar una caché en Redis, con vencimiento a los 15 minutos, delante de PostgreSQL.
+
+Quedan tres pendientes: revisar el archivo config.yaml, actualizar la API a HTTPS y medir el consumo de memoria, que hoy ronda el 72 %. El costo mensual estimado es de US$ 48,50. La próxima revisión es el 14 de marzo de 2027 a las 10:30.

@@ -1,0 +1,8 @@
+{
+  "cuenta": "tu-cuenta@example.com",
+  "proyecto": "id-del-proyecto-de-google-cloud",
+  "voz": "kore",
+  "velocidad": 1.0,
+  "velocidades": {"kore": 1.0, "orus": 1.4},
+  "limite_mensual": 900000
+}
